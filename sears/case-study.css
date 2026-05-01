@@ -115,3 +115,9 @@ body.casestudy-page {
   .site-wrapper {
     background: white;
   }
+
+  .hero-box {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
