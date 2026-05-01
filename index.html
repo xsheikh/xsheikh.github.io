@@ -7,72 +7,88 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="home-page">
+<body>
 
-  <!-- HEADER -->
-  <header class="home-header">
-    <h1>
-        <a href="aboutme.html" class="logo-link">Xanaan Portfolio</a>
-      </h1>
-   
+  <header class="portfolio-header">
+    <a href="index.html" class="logo">Xanaan Portfolio</a>
+
+    <nav class="portfolio-nav">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
   </header>
 
-  <!-- MAIN -->
-  <main class="home-container">
+  <main class="portfolio">
 
-    <h2>Hi Welcome!</h2>
-
-    <!-- ABOUT -->
-    <section class="home-card">
-      <h2>About Me</h2>
-      <p>
+    <section class="hero">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Data Science & UX Design Student</h1>
+      <p class="hero-text">
         Hi, my name is Xanaan Sheikh. I am interested in data science and UX design,
-        and I enjoy creating user-friendly websites. My skills include HTML, CSS,
+        and I enjoy creating clean, user-friendly websites.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="sears/case-study.html" class="btn-outline">View Case Study</a>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">Featured Work</p>
+        <h2>Projects</h2>
+      </div>
+
+      <div class="project-card">
+        <div class="project-preview">
+          <span>Sears Website Redesign</span>
+        </div>
+
+        <div class="project-info">
+          <h3>Sears Website Redesign</h3>
+
+          <p>
+            This case study documents the redesign process for a Sears-inspired retail website.
+            The goal was to improve the shopping experience by making navigation clearer,
+            pages more consistent, and the overall interface easier to use.
+          </p>
+
+          <div class="tag-row">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Java</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+            <span>UX Design</span>
+          </div>
+
+          <div class="project-buttons">
+            <a href="sears/case-study.html" class="btn">Case Study</a>
+            <a href="sears/index.html" class="btn-outline">Live Website</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">About Me</p>
+        <h2>Creating user-friendly websites</h2>
+      </div>
+
+      <p>
+        I am interested in data science and UX design. I enjoy creating websites
+        that are clean, easy to use, and organized. My skills include HTML, CSS,
         Java, JavaScript, and Python.
       </p>
     </section>
 
-    <!-- SKILLS -->
-    <section class="home-card">
-      <h2>My Skills</h2>
-      <div class="skills-list">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>Java</span>
-        <span>JavaScript</span>
-        <span>Python</span>
-      </div>
-    </section>
-
-      <!-- PROJECTS -->
-<section class="home-card">
-    <h2>Projects</h2>
-  
-    <div class="projects-list">
-  
-      <div class="project-item">
-        <h3>Sears Website Redesign</h3>
-  
-        <p>
-          This case study documents the redesign process for a Sears-inspired retail website. 
-          The goal was to improve the shopping experience by making navigation clearer, 
-          pages more consistent, and the overall interface easier to use.
-        </p>
-  
-        <a href="sears/index.html" class="btn"> Live Website</a>
-        <a href="sears/case-study.html" class="btn">View Case Study</a>
-      </div>
-  
-    </div>
-  </section>
-
-
-   
-<section>
-
-
-</section>
   </main>
+
+  <footer class="footer">
+    <p>© 2026 Xanaan Sheikh. Portfolio Website.</p>
+  </footer>
 
 </body>
 </html>
